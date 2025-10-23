@@ -1,0 +1,33 @@
+body {    
+    background-image: url("läskigt.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: orange;
+    font-family: 'Creepster', cursive;
+}
+
+.flexbox {
+    width: 100%;
+    height: 50vh;
+    display: flex;
+}
+
+.ftpr {
+    width: 100%;
+    margin: 2vh;
+    height: 50vh;
+}
+
+
+
+#fredbear {
+    background-image: url("fazbear.jpg");
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+}
+
+#fredbear:hover {
+    background-image: url("fazjump.gif");
+}
